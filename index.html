@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Trivia Interactiva - Contador</title>
+	<link rel="stylesheet" href="styles.css">
+	<!-- anime.js CDN -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+	<div class="container">
+		<header class="topbar">
+			<h1 class="title">Trivia Interactiva</h1>
+			<div class="meta">
+				<span id="score" class="metaItem">Puntuación: 0</span>
+				<span id="qnum" class="metaItem">Pregunta: 0/0</span>
+			</div>
+		</header>
+
+		<main>
+			<section id="questionCard" class="card">
+				<div class="questionHeader">
+					<div id="timeLabel" class="timeLabel" aria-live="polite">00:00</div>
+					<div class="progressWrap" aria-hidden="true">
+						<div id="progressBar" class="progressBar" style="transform:scaleX(1)"></div>
+					</div>
+				</div>
+
+				<div id="questionText" class="question" aria-live="polite">Cargando preguntas...</div>
+
+				<div id="choices" class="choices" role="list">
+					<!-- botones de opciones generados dinámicamente -->
+				</div>
+
+				<div class="controls">
+					<button id="nextBtn" class="btn" disabled>Siguiente</button>
+				</div>
+			</section>
+
+			<section id="results" class="card hidden">
+				<h2>Resultados</h2>
+				<p id="finalScore">Tu puntuación: 0</p>
+				<button id="restartBtn" class="btn">Reiniciar</button>
+			</section>
+		</main>
+	</div>
+
+	<script src="js.js"></script>
+</body>
+</html>

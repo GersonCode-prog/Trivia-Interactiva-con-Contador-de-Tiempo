@@ -1,0 +1,20 @@
+[
+	{
+		"id":1,
+		"question":"¿Cuál es la capital de Francia?",
+		"choices":["Berlín","Madrid","París","Roma"],
+		"answer":2
+	},
+	{
+		"id":2,
+		"question":"¿Qué lenguaje se ejecuta en el navegador del cliente?",
+		"choices":["Python","JavaScript","C#","Java"],
+		"answer":1
+	},
+	{
+		"id":3,
+		"question":"¿Cuál es la unidad básica de una base de datos relacional?",
+		"choices":["Tabla","Archivo","Columna","Registro"],
+		"answer":0
+	}
+]
